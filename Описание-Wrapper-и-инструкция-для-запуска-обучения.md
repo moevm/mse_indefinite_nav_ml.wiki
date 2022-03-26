@@ -34,11 +34,11 @@ python3 train.py
 Процесс обучения:
 
 <p align="center">
-<img src="instructions/screenshots/running.png"><br>
+<img src="https://github.com/moevm/mse_indefinite_nav_ml/blob/instructions/instructions/screenshots/running.png"><br>
 </p>
 
 Можно выбрать другую карту (выбираются карты, содержащиеся в директории PythonXX/site-packages/duckietown_world/data/gd1/maps), указав в конфигурации в train.py её название:
 
 <p align="center">
-<img src="instructions/screenshots/config.png"><br>
+<img src="https://github.com/moevm/mse_indefinite_nav_ml/blob/instructions/instructions/screenshots/config.png"><br>
 </p>
