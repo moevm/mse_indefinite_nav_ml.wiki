@@ -2,9 +2,7 @@
 
 В скрипте train.py изменена конфигурация:
 
-<p align="center">
-<img src="instructions/screenshots/config.png"><br>
-</p>
+![](https://github.com/moevm/mse_indefinite_nav_ml/blob/instructions/instructions/screenshots/config.png)
 
 При такой конфигурации обучение запускается на карте crossroads.yaml из директории maps.
 
